@@ -1,21 +1,14 @@
-# Ticket Book
+# Effective Mobile test task
 
-[![GitHub Repository](https://img.shields.io/badge/GitHub-daik1i--man%2Fticket--book-blue?logo=github)](https://github.com/daik1i-man/ticket-book)
-
-## Overview
-
-**Ticket Book** is a project repository developed in TypeScript. This repository is designed to provide a robust solution for managing, booking, or tracking tickets for various use cases. The project follows modern development standards and is structured for scalability and maintainability.
+[![GitHub Repository](https://img.shields.io/badge/GitHub-daik1i--man%2Feffective_mobile_test_task-blue?logo=github)](https://github.com/daik1i-man/effective_mobile_test_task)
 
 ## Features
 
-- Ticket management and booking functionalities
-- Written in TypeScript for type safety and maintainability
-- Follows modern software engineering best practices
-
-## API Documentation
-
-- The API documentation is available via Postman:  
-  [https://documenter.getpostman.com/view/34666004/2sB3QNp8Cu](https://documenter.getpostman.com/view/34666004/2sB3QNp8Cu)
+1. User registration
+2. User authorization
+3. Getting a user (either the admin or the user themselves can get it)
+4. Getting a list of users - only for the admin
+5. Blocking a user - either the admin or the user themselves
 
 ## Getting Started
 
@@ -27,8 +20,8 @@
 ### Installation
 
 ```bash
-git clone https://github.com/daik1i-man/ticket-book.git
-cd ticket-book
+git clone https://github.com/daik1i-man/effective_mobile_test_task
+cd effective_mobile_test_task
 npm install
 # or
 yarn install
